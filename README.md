@@ -8,7 +8,6 @@ I specialize in Flutter, clean architecture, real-time applications, and team le
 
 ## 🚀 About Me
 - 4+ years of professional Flutter development experience
-- Lead Flutter developer at a product-based company
 - Experience in managing and mentoring developers
 - Strong focus on scalable architecture and clean code
 - Hands-on experience with AI tools and workflow automation
