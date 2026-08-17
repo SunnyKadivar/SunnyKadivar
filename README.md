@@ -1,13 +1,13 @@
 # Hi 👋 I'm Sunny Kadivar
 
-Senior Flutter Developer with 4+ years of experience in building scalable, high-performance mobile applications for Android and iOS.
+Senior Flutter Developer with 5+ years of experience in building scalable, high-performance mobile applications for Android and iOS.
 
 I specialize in Flutter, clean architecture, real-time applications, and team leadership. I actively use AI tools to improve development speed and code quality.
 
 ---
 
 ## 🚀 About Me
-- 4+ years of professional Flutter development experience
+- 5+ years of professional Flutter development experience
 - Experience in managing and mentoring developers
 - Strong focus on scalable architecture and clean code
 - Hands-on experience with AI tools and workflow automation
@@ -18,7 +18,7 @@ I specialize in Flutter, clean architecture, real-time applications, and team le
 
 **Mobile Development**
 - Flutter, Dart
-- GetX, Bloc, Provider
+- Bloc, GetX, Provider
 - Clean Architecture, MVVM, MVC, SOLID
 
 **Backend & Services**
